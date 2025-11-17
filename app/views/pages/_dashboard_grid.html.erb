@@ -1,0 +1,70 @@
+<div class="df-dashboard-grid">
+    <%= link_to root_path, class: "df-dashboard-card" do %>
+        <div class="df-dashboard-card-image" style="background-image: url('<%= asset_path('projects.jpg') %>');">
+        </div>
+        <div class="df-dashboard-card-content">
+            <h6>Your</h6>
+            <h4>Projects</h4>
+        </div>
+    <% end %>
+    <%= link_to root_path, class: "df-dashboard-card" do %>
+        <div class="df-dashboard-card-image" style="background-image: url('<%= asset_path('data.jpg') %>');">
+        </div>
+        <div class="df-dashboard-card-content">
+            <h6>Your</h6>
+            <h4>Data</h4>
+        </div>
+    <% end %>
+    <%= link_to root_path, class: "df-dashboard-card" do %>
+        <div class="df-dashboard-card-image" style="background-image: url('<%= asset_path('support.jpg') %>');">
+        </div>
+        <div class="df-dashboard-card-content">
+            <h6>Customer</h6>
+            <h4>Support</h4>
+        </div>
+    <% end %>
+    <div class="df-dashboard-card df-dashboard-card-split" >
+        <div class="df-dashboard-card-widget">
+            <h6>Total Trees Planted</h6>
+            <h3>7194</h3>
+            <div class="df-trees-planted-icon-container">
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+                <i class="fa-solid fa-tree"></i>
+            </div>
+        </div>
+        <%= link_to root_path,  class: "df-dashboard-card-small" do %>
+            <div class="df-dashboard-card-small-image" style="background-image: url('<%= asset_path('articles.jpg') %>');">
+            </div>
+            <div class="df-dashboard-card-content">
+                <h6>News</h6>
+                <h4>Articles</h4>
+            </div>
+        <% end %>
+    </div>
+</div>

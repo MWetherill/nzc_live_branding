@@ -1,0 +1,59 @@
+.df-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 8px;
+}
+
+.df-dashboard-card {
+    height: 100%;
+}
+
+.df-dashboard-card-image, .df-dashboard-card-small-image {
+    background-position: 50% 50%;
+    background-size: cover;
+    width: 100%;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.df-dashboard-card-content {
+    padding: 24px;
+    color: $color_white;
+    background-color: $color_green;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.df-dashboard-card-split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+.df-trees-planted-icon-container {
+    display: grid;grid-template-columns: repeat(12, 1fr);
+    gap: 6px;
+    .fa-tree {
+        font-size: 12px;
+    }
+}
+
+.df-dashboard-card-widget {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: $color_white;
+    background-color: $color_green;
+    border-radius: 8px;
+}
+
+.df-dashboard-card-small {
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 767px) {
+    .df-dashboard-grid {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    }
+}
