@@ -21,6 +21,7 @@ $( document ).on("ready turbo:load", function() {
   } else {
 
     var header_height = $(".df-header").height();
+    
     $(".df-dashboard-grid").css("height", "calc(100vh - " + header_height + "px - 72px)");
 
     var grid_height = $(".df-dashboard-grid").height();
