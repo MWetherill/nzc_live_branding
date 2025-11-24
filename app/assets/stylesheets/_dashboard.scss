@@ -1,59 +1,79 @@
 .df-dashboard-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 8px;
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+  gap: 0.5rem;
 }
 
 .df-dashboard-card {
-    height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
 }
 
-.df-dashboard-card-image, .df-dashboard-card-small-image {
-    background-position: 50% 50%;
-    background-size: cover;
-    width: 100%;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
+.df-dashboard-card-image {
+  background-position: 50% 50%;
+  background-size: cover;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  height: stretch;
+}
+
+#df-dashboard-card-image-projects {
+  background-image: url('projects.jpg');
+}
+
+#df-dashboard-card-image-data {
+  background-image: url('data.jpg');
+}
+
+#df-dashboard-card-image-support {
+  background-image: url('support.jpg');
+}
+
+#df-dashboard-card-image-articles {
+  background-image: url('articles.jpg');
 }
 
 .df-dashboard-card-content {
-    padding: 24px;
-    color: $color_white;
-    background-color: $color_green;
-    border-bottom-left-radius: 8px;
-    border-bottom-right-radius: 8px;
+  padding: 24px;
+  color: $color_white;
+  background-color: $color_green;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
 }
 
 .df-dashboard-card-split {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 8px;
-}
-
-.df-trees-planted-icon-container {
-    display: grid;grid-template-columns: repeat(12, 1fr);
-    gap: 6px;
-    .fa-tree {
-        font-size: 12px;
-    }
-}
-
-.df-dashboard-card-widget {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    color: $color_white;
-    background-color: $color_green;
-    border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
 
 .df-dashboard-card-small {
-    border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  background-color: $color_green;
+  border-radius: 8px;
+  color: $color_white;
+}
+
+.df-dashboard-card-small-trees-coniatiner {
+  display: grid;grid-template-columns: repeat(12, 1fr);
+  gap: 6px;
+  .fa-tree {
+      font-size: 12px;
+  }
 }
 
 @media screen and (max-width: 767px) {
-    .df-dashboard-grid {
-        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    }
+  .df-dashboard-grid {
+      flex-direction: column;
+  }
+  .df-dashboard-card, .df-dashboard-card-small {
+    height: 320px;
+    flex: unset;
+  }
+  .df-dashboard-card-image {
+    height: inherit;
+  }
 }

@@ -59,7 +59,7 @@ $font_bold: 'Helvetica Neue Bold', Arial, sans-serif;
 
 $font_light: 'Helvetica Neue Light', Arial, sans-serif;
 .df-font-light {
-    font-family: $font_light
+    font-family: $font_light;
 }
 
 @font-face {
@@ -77,7 +77,7 @@ $font_light: 'Helvetica Neue Light', Arial, sans-serif;
 
 $font_thin: 'Helvetica Neue Thin', Arial, sans-serif;
 .df-font-thin {
-    font-family: $font_thin
+    font-family: $font_thin;
 }
 
 @font-face {
@@ -95,5 +95,5 @@ $font_thin: 'Helvetica Neue Thin', Arial, sans-serif;
 
 $font_number: 'Moul', Arial, sans-serif;
 .df-font-number {
-    font-family: $font_number
+    font-family: $font_number;
 }
