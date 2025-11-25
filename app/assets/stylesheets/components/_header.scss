@@ -3,11 +3,11 @@
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 24px;
+  margin-bottom: 1.5rem;
 }
 
 .header__logo {
-  height: 56px;
+  height: 3.75rem;
   width: auto;
 }
 
@@ -17,6 +17,6 @@
   }
 
   .header__logo {
-    margin: 16px 0 24px;
+    margin: 1rem 0 1.5rem;
   }
 }

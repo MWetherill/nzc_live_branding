@@ -1,5 +1,5 @@
 .dashboard__intro {
-    margin-bottom: 24px;
+    margin-bottom: 1.5rem;
     text-align: start;
 }
 
@@ -13,14 +13,14 @@
 .dashboard__card {
   display: flex;
   flex-direction: column;
-  border-radius: 8px;
+  border-radius: 0.5rem;
 }
 
 .dashboard__card--image {
   background-position: 50% 50%;
   background-size: cover;
-  border-top-left-radius: 8px;
-  border-top-right-radius: 8px;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
   height: stretch;
 }
 
@@ -41,11 +41,11 @@
 }
 
 .dashboard__card--content {
-  padding: 24px;
+  padding: 1.5rem;
   color: var(--color__white);
   background-color: var(--color__green);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
 }
 
 .dashboard__card--split {
@@ -58,7 +58,7 @@
   display: flex;
   flex-direction: column;
   background-color: var(--color__green);
-  border-radius: 8px;
+  border-radius: 0.5rem;
   color: var(--color__white);
 }
 
@@ -66,7 +66,7 @@
   display: grid;grid-template-columns: repeat(12, 1fr);
   gap: 6px;
   .fa-tree {
-      font-size: 12px;
+      font-size: 0.75;
   }
 }
 

@@ -23,10 +23,12 @@
   </head>
 
   <body>
-    <%= render "layouts/components/sidebar" %>
-    <div class="page-content">
-      <%= render "layouts/components/header" %>
-      <%= yield %>
+    <div class="page__container">
+      <%= render "layouts/components/sidebar" %>
+      <div class="page__content">
+        <%= render "layouts/components/header" %>
+        <%= yield %>
+      </div>
     </div>
   </body>
 </html>

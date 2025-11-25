@@ -38,11 +38,17 @@ p {
   text-transform: uppercase;
 }
 
-.page-content {
+.page__container {
+  display: flex;
+  flex-direction: row;
+  margin: auto;
+  width: 100%;
+}
+
+.page__content {
   display: flex;
   flex-direction: column;
-  margin-left: 50px;
-  padding: 24px;
+  padding: 1.5rem;
   min-height: 100vh;
 }
 
@@ -59,9 +65,10 @@ p {
     font-size: 0.75rem;
   }
   
-  .page-content {
-    margin-left: 0;
-    margin-bottom: 56px;
-    padding: 16px;
+  .page__container {
+    flex-direction: column-reverse;
+  }
+  .page__content {
+    padding: 1rem;
   }
 }
