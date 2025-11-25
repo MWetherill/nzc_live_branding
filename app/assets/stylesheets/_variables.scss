@@ -1,99 +1,105 @@
 // colors
-$color_green_dark: #585B56;
-$color_green: #87C38F;
-$color_green_light: #B7E1BD;
-$color_green_lighter: #E6F6E8;
-$color_white: #FCFCFC;
+$color__white: #FCFCFC;
+$color__green--lighter: #E6F6E8;
+$color__green--light: #B7E1BD;
+$color__green: #87C38F;
+$color__green--dark: #585B56;
 
-.df-color-green-dark {
-    color: $color_green_dark !important;
+.color__white {
+  color: $color__white !important;
 }
-
-.df-color-green {
-    color: $color_green !important;
+.color__green--lighter {
+  color: $color__green--lighter !important;
 }
-
-.df-color-green-light {
-    color: $color_green_light !important;
+.color__green--light {
+  color: $color__green--light !important;
 }
-
-.df-color-green-lighter {
-    color: $color_green_lighter !important;
+.color__green {
+  color: $color__green !important;
 }
-
-.df-color-white {
-    color: $color_white !important;
+.color__green--dark {
+  color: $color__green--dark !important;
 }
 
 // fonts
 @font-face {
-    font-family: 'Helvetica Neue Bold';
-    src: url('../fonts/HelveticaNeue-Bold.eot');
-    src: url('../fonts/HelveticaNeue-Bold.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/HelveticaNeue-Bold.woff2') format('woff2'),
-        url('../fonts/HelveticaNeue-Bold.woff') format('woff'),
-        url('../fonts/HelveticaNeue-Bold.ttf') format('truetype'),
-        url('../fonts/HelveticaNeue-Bold.svg#HelveticaNeue-Bold') format('svg');
-    font-weight: bold;
-    font-style: normal;
-    font-display: swap;
+  font-family: 'Helvetica Neue Thin';
+  src: url('../fonts/HelveticaNeue-Thin.eot');
+  src: url('../fonts/HelveticaNeue-Thin.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/HelveticaNeue-Thin.woff2') format('woff2'),
+    url('../fonts/HelveticaNeue-Thin.woff') format('woff'),
+    url('../fonts/HelveticaNeue-Thin.ttf') format('truetype'),
+    url('../fonts/HelveticaNeue-Thin.svg#HelveticaNeue-Thin') format('svg');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
 }
-
-$font_bold: 'Helvetica Neue Bold', Arial, sans-serif;
-.df-font-bold {
-    font-family: $font_bold;
-}
-
 @font-face {
-    font-family: 'Helvetica Neue Light';
-    src: url('../fonts/HelveticaNeue-Light.eot');
-    src: url('../fonts/HelveticaNeue-Light.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/HelveticaNeue-Light.woff2') format('woff2'),
-        url('../fonts/HelveticaNeue-Light.woff') format('woff'),
-        url('../fonts/HelveticaNeue-Light.ttf') format('truetype'),
-        url('../fonts/HelveticaNeue-Light.svg#HelveticaNeue-Light') format('svg');
-    font-weight: 300;
-    font-style: normal;
-    font-display: swap;
+  font-family: 'Helvetica Neue Light';
+  src: url('../fonts/HelveticaNeue-Light.eot');
+  src: url('../fonts/HelveticaNeue-Light.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/HelveticaNeue-Light.woff2') format('woff2'),
+    url('../fonts/HelveticaNeue-Light.woff') format('woff'),
+    url('../fonts/HelveticaNeue-Light.ttf') format('truetype'),
+    url('../fonts/HelveticaNeue-Light.svg#HelveticaNeue-Light') format('svg');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
 }
-
-$font_light: 'Helvetica Neue Light', Arial, sans-serif;
-.df-font-light {
-    font-family: $font_light;
-}
-
 @font-face {
-    font-family: 'Helvetica Neue Thin';
-    src: url('../fonts/HelveticaNeue-Thin.eot');
-    src: url('../fonts/HelveticaNeue-Thin.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/HelveticaNeue-Thin.woff2') format('woff2'),
-        url('../fonts/HelveticaNeue-Thin.woff') format('woff'),
-        url('../fonts/HelveticaNeue-Thin.ttf') format('truetype'),
-        url('../fonts/HelveticaNeue-Thin.svg#HelveticaNeue-Thin') format('svg');
-    font-weight: 100;
-    font-style: normal;
-    font-display: swap;
+  font-family: 'Helvetica Neue Bold';
+  src: url('../fonts/HelveticaNeue-Bold.eot');
+  src: url('../fonts/HelveticaNeue-Bold.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/HelveticaNeue-Bold.woff2') format('woff2'),
+    url('../fonts/HelveticaNeue-Bold.woff') format('woff'),
+    url('../fonts/HelveticaNeue-Bold.ttf') format('truetype'),
+    url('../fonts/HelveticaNeue-Bold.svg#HelveticaNeue-Bold') format('svg');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
 }
-
-$font_thin: 'Helvetica Neue Thin', Arial, sans-serif;
-.df-font-thin {
-    font-family: $font_thin;
-}
-
 @font-face {
-    font-family: 'Moul';
-    src: url('../fonts/Moul-Regular.eot');
-    src: url('../fonts/Moul-Regular.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/Moul-Regular.woff2') format('woff2'),
-        url('../fonts/Moul-Regular.woff') format('woff'),
-        url('../fonts/Moul-Regular.ttf') format('truetype'),
-        url('../fonts/Moul-Regular.svg#Moul-Regular') format('svg');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
+  font-family: 'Moul';
+  src: url('../fonts/Moul-Regular.eot');
+  src: url('../fonts/Moul-Regular.eot?#iefix') format('embedded-opentype'),
+    url('../fonts/Moul-Regular.woff2') format('woff2'),
+    url('../fonts/Moul-Regular.woff') format('woff'),
+    url('../fonts/Moul-Regular.ttf') format('truetype'),
+    url('../fonts/Moul-Regular.svg#Moul-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
-$font_number: 'Moul', Arial, sans-serif;
-.df-font-number {
-    font-family: $font_number;
+$font--thin: 'Helvetica Neue Thin', Arial, sans-serif;
+$font--light: 'Helvetica Neue Light', Arial, sans-serif;
+$font--bold: 'Helvetica Neue Bold', Arial, sans-serif;
+$font--number: 'Moul', Arial, sans-serif;
+
+.font--thin {
+  font-family: $font--thin;
+}
+.font--light {
+  font-family: $font--light;
+}
+.font--bold {
+  font-family: $font--bold;
+}
+.font--number {
+  font-family: $font--number;
+}
+
+// root
+:root {
+  // colors
+  --color__white: #{$color__white};
+  --color__green--lighter: #{$color__green--lighter};
+  --color__green--light: #{$color__green--light};
+  --color__green: #{$color__green};
+  --color__green--dark: #{$color__green--dark};
+  // fonts
+  --font--thin: #{$font--thin};
+  --font--light: #{$font--light};
+  --font--bold: #{$font--bold};
+  --font--number: #{$font--number};
 }

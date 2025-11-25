@@ -1,10 +1,10 @@
-.df-sidebar {
+.sidebar {
     position: fixed;
     top: 0;
     min-height: 100vh;
     width: 50px;
-    background-color: $color_green_dark;
-    padding: 24px 8px;
+    background-color: var(--color__green--dark );
+    padding: 24px 8px 0;
     border-top-right-radius: 8px;
     border-bottom-right-radius: 8px;
     box-shadow: 0px 0px 11px 0px rgba(0,0,0,0.34);
@@ -16,24 +16,25 @@
     align-items: center;
 }
 
-.df-sidebar-top, .df-sidebar-bottom {
+.sidebar__top, .sidebar__bottom {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.df-sidebar-icon {
+.sidebar__icon {
     width: 24px;
     height: auto;
-    color: $color_white;
+    color: var(--color__white);
+    margin-bottom: 24px;
 }
 
 @media screen and (max-width: 767px) {
-    .df-sidebar {
+    .sidebar{
         top: unset;
         bottom: 0;
-        width: 100vw;
+        width: 100%;
         min-height: unset;
         height: unset;
         padding: 16px;
@@ -43,15 +44,15 @@
         justify-content: space-around;
     }
 
-    .df-sidebar-top, .df-sidebar-bottom {
+    .sidebar__top, .sidebar__bottom {
         flex-direction: row;
         justify-content: space-around;
         width: 50%;
     }
 
-    .df-sidebar-icon {
+    .sidebar__icon {
         width: auto;
         height: 24px;
-        color: $color_white;
+        margin-bottom: 0;
     }
 }

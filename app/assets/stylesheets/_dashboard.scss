@@ -42,8 +42,8 @@
 
 .dashboard__card--content {
   padding: 24px;
-  color: $color_white;
-  background-color: $color_green;
+  color: var(--color__white);
+  background-color: var(--color__green);
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
 }
@@ -57,9 +57,9 @@
 .dashboard__card--small {
   display: flex;
   flex-direction: column;
-  background-color: $color_green;
+  background-color: var(--color__green);
   border-radius: 8px;
-  color: $color_white;
+  color: var(--color__white);
 }
 
 .dashboard__card--small-trees-coniatiner {
