@@ -1,3 +1,8 @@
+.dashboard__intro {
+    margin-bottom: 24px;
+    text-align: start;
+}
+
 .dashboard__grid {
   display: flex;
   flex-direction: row;
@@ -66,6 +71,9 @@
 }
 
 @media screen and (max-width: 767px) {
+  .dashboard__intro {
+        text-align: center;
+    }
   .dashboard__grid {
       flex-direction: column;
   }

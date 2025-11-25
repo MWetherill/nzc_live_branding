@@ -1,31 +1,22 @@
-.df-header-top {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 24px;
+.header__top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
 }
 
-.df-header-logo {
-    height: 56px;
-    width: auto;
-}
-
-.df-header-bottom {
-    margin-bottom: 24px;
-    text-align: start;
+.header__logo {
+  height: 56px;
+  width: auto;
 }
 
 @media screen and (max-width: 767px) {
-    .df-header-top {
-        flex-direction: column-reverse;
-    }
+  .header__top {
+    flex-direction: column-reverse;
+  }
 
-    .df-header-logo {
-        margin: 16px 0 24px;
-    }
-
-    .df-header-bottom {
-        text-align: center;
-    }
+  .header__logo {
+    margin: 16px 0 24px;
+  }
 }
