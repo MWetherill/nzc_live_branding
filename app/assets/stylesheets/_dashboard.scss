@@ -1,17 +1,17 @@
-.df-dashboard-grid {
+.dashboard__grid {
   display: flex;
   flex-direction: row;
   flex-grow: 1;
   gap: 0.5rem;
 }
 
-.df-dashboard-card {
+.dashboard__card {
   display: flex;
   flex-direction: column;
   border-radius: 8px;
 }
 
-.df-dashboard-card-image {
+.dashboard__card--image {
   background-position: 50% 50%;
   background-size: cover;
   border-top-left-radius: 8px;
@@ -19,23 +19,23 @@
   height: stretch;
 }
 
-#df-dashboard-card-image-projects {
+#dashboard__card--image-projects {
   background-image: url('projects.jpg');
 }
 
-#df-dashboard-card-image-data {
+#dashboard__card--image-data {
   background-image: url('data.jpg');
 }
 
-#df-dashboard-card-image-support {
+#dashboard__card--image-support {
   background-image: url('support.jpg');
 }
 
-#df-dashboard-card-image-articles {
+#dashboard__card--image-articles {
   background-image: url('articles.jpg');
 }
 
-.df-dashboard-card-content {
+.dashboard__card--content {
   padding: 24px;
   color: $color_white;
   background-color: $color_green;
@@ -43,13 +43,13 @@
   border-bottom-right-radius: 8px;
 }
 
-.df-dashboard-card-split {
+.dashboard__card--split {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
 }
 
-.df-dashboard-card-small {
+.dashboard__card--small {
   display: flex;
   flex-direction: column;
   background-color: $color_green;
@@ -57,7 +57,7 @@
   color: $color_white;
 }
 
-.df-dashboard-card-small-trees-coniatiner {
+.dashboard__card--small-trees-coniatiner {
   display: grid;grid-template-columns: repeat(12, 1fr);
   gap: 6px;
   .fa-tree {
@@ -66,14 +66,14 @@
 }
 
 @media screen and (max-width: 767px) {
-  .df-dashboard-grid {
+  .dashboard__grid {
       flex-direction: column;
   }
-  .df-dashboard-card, .df-dashboard-card-small {
+  .dashboard__card, .dashboard__card--small {
     height: 320px;
     flex: unset;
   }
-  .df-dashboard-card-image {
+  .dashboard__card--image {
     height: inherit;
   }
 }
