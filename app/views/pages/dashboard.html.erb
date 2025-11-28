@@ -1,42 +1,50 @@
-<p class="dashboard__intro">DataForest is an organization committed to the vital mission of tree planting, recognizing the essential role that trees play in sustaining our environment. By focusing on reforestation and afforestation efforts, DataForest aims to combat climate change, enhance biodiversity, and restore natural habitats. The organization engages in various initiatives that not only involve planting trees but also educating communities about the importance of forests and promoting sustainable land management practices.</p>
 <div class="dashboard__grid">
-  <%= link_to root_path, class: "dashboard__card col" do %>
-    <div id="dashboard__card--image-projects" class="dashboard__card--image"></div>
-    <h4 class="dashboard__card--content">
+  <%= link_to root_path, class: "dashboard__card col-12 col-sm" do %>
+    <div id="dashboard__card-image-1" class="dashboard__card-image">
+      <div class="dashboard__card-image-overlay"></div>
+    </div>
+    <h4 class="dashboard__card-content">
       <div class="h6">Your</div>
       <div class="h4">Projects</div>
     </h4>
   <% end %>
-  <%= link_to root_path, class: "dashboard__card col" do %>
-    <div id="dashboard__card--image-data" class="dashboard__card--image"></div>
-    <h4 class="dashboard__card--content">
-      <div class="h6">Your</div>
-      <div class="h4">Data</div>
-    </h4>
-  <% end %>
-  <%= link_to root_path, class: "dashboard__card col" do %>
-    <div id="dashboard__card--image-support" class="dashboard__card--image"></div>
-    <h4 class="dashboard__card--content">
-      <div class="h6">Customer</div>
-      <div class="h4">Support</div>
-    </h4>
-  <% end %>
-  <div class="dashboard__card--split col">
-    <div class="dashboard__card--small justify-content-center align-items-center col">
-      <div class="h6">Total Trees Planted</div>
-      <div class="h3">7194</div>
-      <div class="dashboard__card--small-trees-coniatiner">
-        <% 28.times do %>
-          <i class="fa-solid fa-tree"></i>
-        <% end %>
-      </div>
+  <%= link_to root_path, class: "dashboard__card col-12 col-sm" do %>
+    <div id="dashboard__card-image-2" class="dashboard__card-image">
+      <div class="dashboard__card-image-overlay"></div>
     </div>
-    <%= link_to root_path, class:"dashboard__card--small col" do %>
-      <div id="dashboard__card--image-articles" class="dashboard__card--image"></div>
-      <h4 class="dashboard__card--content">
-        <div class="h6">News</div>
-        <div class="h4">Articles</div>
-      </h4>
-    <% end %>
+    <h4 class="dashboard__card-content">
+      <div class="h6">Your</div>
+      <div class="h4">Reports</div>
+    </h4>
+  <% end %>
+  <div class="dashboard__card-container dashboard__card col-12 col-md-6">
+    <div class="dashboard__card-horizontal col">
+      <div class="widget__title">Total Embodied Carbon in the last 7 days - All Projects</div>
+      <div class="d-flex flex-row justify-content-between align-items-center w-100">
+        <div class="h3">4,180,992</div>
+        <img src="<%= asset_path('icons/arrow.svg') %>"  class="widget__arrow icon--color">
+      </div>
+      <p>In the last 7 days, <span class="font--bold">23rd October 2025 - 29th October 2025</span>, your projects have registered <span class="font--bold">4,180,992 kgCO2e</span> that is <span class="font--bold">11%</span> below their cumulative target of  <span class="font--bold">4,640,901 kgCO2e</span> - that saving is enough to power 10 houses for 1 year!</p>
+    </div>
+    <div class="dashboard__card-horizontal--split col">
+      <%= link_to root_path, class: "dashboard__card-small col" do %>
+        <div id="dashboard__card-image-3" class="dashboard__card-image">
+          <div class="dashboard__card-image-overlay"></div>
+        </div>
+        <h4 class="dashboard__card-content">
+          <div class="h6">Customer</div>
+          <div class="h4">Support</div>
+        </h4>
+      <% end %>
+      <%= link_to root_path, class: "dashboard__card-small col" do %>
+        <div id="dashboard__card-image-4" class="dashboard__card-image">
+          <div class="dashboard__card-image-overlay"></div>
+        </div>
+        <h4 class="dashboard__card-content">
+          <div class="h6">The</div>
+          <div class="h4">NZC Suite</div>
+        </h4>
+      <% end %>
+    </div>
   </div>
 </div>

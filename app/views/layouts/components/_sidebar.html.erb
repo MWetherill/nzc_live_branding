@@ -1,18 +1,46 @@
 <div class="sidebar">
   <div class="sidebar__top">
     <%= link_to root_path do %>
-      <i class="sidebar__icon fa fa-house"></i>
+      <img src="<%= asset_path('icons/account.svg') %>" id="sidebar__icon-account" class="sidebar__icon icon--color">
     <% end %>
+    <hr class="w-100 my-0">
     <%= link_to root_path do %>
-      <i class="sidebar__icon fa fa-chart-line"></i>
+      <img src="<%= asset_path('icons/home.svg') %>"  class="sidebar__icon icon--color">
     <% end %>
   </div>
   <div class="sidebar__bottom">
+    <hr class="w-100 my-0">
     <%= link_to root_path do %>
-      <i class="sidebar__icon fa fa-circle-user"></i>
+      <img src="<%= asset_path('icons/buildings.svg') %>"  class="sidebar__icon icon--color">
     <% end %>
     <%= link_to root_path do %>
-      <i class="sidebar__icon fa fa-door-open"></i>
+      <img src="<%= asset_path('icons/user.svg') %>"  class="sidebar__icon icon--color">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/key.svg') %>"  class="sidebar__icon icon--color">
+    <% end %>
+    <hr class="w-100 my-0">
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_live.svg') %>"  class="sidebar__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_plus_lite.svg') %>"  class="sidebar__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_plus.svg') %>"  class="sidebar__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_pro.svg') %>"  class="sidebar__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_mp.svg') %>"  class="sidebar__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_hub.svg') %>"  class="sidebar__icon">
+    <% end %>
+    <hr class="w-100 my-0">
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/logout.svg') %>"  id="sidebar__icon-logout" class="sidebar__icon icon--color">
     <% end %>
   </div>
 </div>

@@ -1,0 +1,32 @@
+<div class="menu d-none">
+  <i class="menu--close fa-solid fa-xmark"></i>
+  <img src="<%= asset_path('logos/nzc_live.svg') %>"  class="menu__logo">
+  <%= link_to "Your account", root_path, class: "menu__item" %>
+  <hr>
+  <%= link_to "Home", root_path, class: "menu__item" %>
+  <hr>
+  <%= link_to "Buildings", root_path, class: "menu__item" %>
+  <%= link_to "Users", root_path, class: "menu__item" %>
+  <%= link_to "Management", root_path, class: "menu__item" %>
+  <hr>
+  <div class="d-flex flex-row justify-content-center align-items-center">
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_live.svg') %>"  class="menu__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_plus_lite.svg') %>"  class="menu__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_plus.svg') %>"  class="menu__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_pro.svg') %>"  class="menu__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_mp.svg') %>"  class="menu__icon">
+    <% end %>
+    <%= link_to root_path do %>
+      <img src="<%= asset_path('icons/nzc_hub.svg') %>"  class="menu__icon">
+    <% end %>
+  </div>
+</div>

@@ -1,0 +1,42 @@
+.menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: var(--color--white);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  hr {
+    width: 48px;
+  }
+}
+
+.menu--close {
+  cursor: pointer;
+  font-size: 1.5rem;
+  position: absolute;
+  top: 24px;
+  right: 24px;
+}
+
+.menu__logo {
+  height: 60px;
+  width: auto;
+  margin-bottom: 2rem;
+}
+
+.menu__item {
+  font-size: 1.25rem;
+  font-family: $font--bold;
+}
+
+.menu__icon {
+  height: 24px;
+  width: auto;
+  margin: 0 4px;
+}

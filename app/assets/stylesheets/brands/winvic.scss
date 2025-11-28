@@ -1,0 +1,68 @@
+// colors
+$color--winvic--red: #D21B18;
+$color--winvic--teal: #00677F;
+$color--winvic--teal--lightest: #E6F0F3;
+
+.color--winvic--red{
+  color: $color--winvic--red!important;
+}
+.bg-color--winvic--red{
+  background-color: $color--winvic--red!important;
+}
+.color--winvic--teal{
+  color: $color--winvic--teal!important;
+}
+.bg-color--winvic--teal{
+  background-color: $color--winvic--teal!important;
+}
+.color--winvic--teal--lightest{
+  color: $color--winvic--teal--lightest!important;
+}
+.bg-color--winvic--teal--lightest{
+  background-color: $color--winvic--teal--lightest!important;
+}
+
+// root
+:root {
+  --color--winvic--red: #{$color--winvic--red};
+  --color--winvic--teal: #{$color--winvic--teal};
+  --color--winvic--teal--lightest: #{$color--winvic--teal--lightest};
+}
+
+// styles
+
+.winvic {
+  // sidebar
+  .icon--color {
+    filter: brightness(0) saturate(100%) invert(24%) sepia(100%) saturate(1264%) hue-rotate(164deg) brightness(93%) contrast(102%);
+  }
+  #sidebar__icon-account, #sidebar__icon-logout {
+    filter: brightness(0) saturate(100%) invert(22%) sepia(53%) saturate(6172%) hue-rotate(352deg) brightness(83%) contrast(96%);
+  }
+  // menu
+  .menu__item {
+    color: var(--color--winvic--teal);
+  }
+  // header
+  .header__logo-brand {
+    height: 70px;
+  }
+  // buttons
+  .nzc-btn {
+    background-color: var(--color--winvic--teal);
+  }
+  // dashboard - cards
+  .dashboard__card-content {
+    background-color: var(--color--winvic--red);
+  }
+  .dashboard__card-image-overlay {
+    background-color: var(--color--winvic--teal);
+  }
+  .dashboard__card-horizontal {
+    color: var(--color--winvic--teal);
+    background-color: var(--color--winvic--teal--lightest);
+  }
+  .widget__arrow {
+    filter: brightness(0) saturate(100%) invert(24%) sepia(100%) saturate(1264%) hue-rotate(164deg) brightness(93%) contrast(102%);
+  }
+}

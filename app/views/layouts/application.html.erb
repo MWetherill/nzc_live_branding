@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title><%= content_for(:title) || "DataForest" %></title>
+    <title><%= content_for(:title) || "NZCLiveBranding" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -23,12 +23,13 @@
   </head>
 
   <body>
-    <div class="page__container">
+    <div class="page__container nzc_live">
       <%= render "layouts/components/sidebar" %>
       <div class="page__content">
-        <%= render "layouts/components/header" %>
+        <%= render partial: "layouts/components/header", locals: {logo: "logos/nzc_live.svg"} %>
         <%= yield %>
       </div>
+      <%= render "layouts/components/menu" %>
     </div>
   </body>
 </html>

@@ -1,7 +1,12 @@
 @import 'bootstrap/scss/bootstrap';
 @import 'bootstrap-icons/font/bootstrap-icons';
 @import 'variables';
-@import 'theme';
+@import 'styles';
+@import 'components/buttons';
 @import 'components/sidebar';
 @import 'components/header';
+@import 'components/menu';
+@import 'brands/nzc_live';
+@import 'brands/winvic';
+@import 'brands/panattoni';
 @import 'pages/dashboard';

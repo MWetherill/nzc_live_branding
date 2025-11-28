@@ -1,0 +1,57 @@
+// colors
+$color--panattoni: #001744;
+$color--panattoni--lightest: #E6E8ED;
+
+.color--panattoni{
+  color: $color--panattoni!important;
+}
+.bg-color--panattoni{
+  background-color: $color--panattoni!important;
+}
+.color--panattoni--lightest{
+  color: $color--panattoni--lightest!important;
+}
+.bg-color--panattoni--lightest{
+  background-color: $color--panattoni--lightest!important;
+}
+
+// root
+:root {
+  --color--panattoni: #{$color--panattoni};
+  --color--panattoni--lightest: #{$color--panattoni--lightest};
+}
+
+// styles
+
+.panattoni {
+  // sidebar
+  .icon--color {
+    filter: brightness(0) saturate(100%) invert(11%) sepia(22%) saturate(5675%) hue-rotate(203deg) brightness(90%) contrast(110%);
+  }
+  // menu
+  .menu__item {
+    color: var(--color--panattoni);
+  }
+  // header
+  .header__logo-brand {
+    height: 50px;
+  }
+  // buttons
+  .nzc-btn {
+    background-color: var(--color--panattoni);
+  }
+  // dashboard - cards
+  .dashboard__card-content {
+    background-color: var(--color--panattoni);
+  }
+  .dashboard__card-image-overlay {
+    background-color: var(--color--panattoni);
+  }
+  .dashboard__card-horizontal {
+    color: var(--color--panattoni);
+    background-color: var(--color--panattoni--lightest);
+  }
+  .widget__arrow {
+    filter: brightness(0) saturate(100%) invert(11%) sepia(22%) saturate(5675%) hue-rotate(203deg) brightness(90%) contrast(110%);
+  }
+}

@@ -1,0 +1,68 @@
+// colors
+$color--nzc-live: #167675;
+$color--nzc-live--light: #74ADAC;
+$color--nzc-live--lighter: #B8D4D4;
+$color--nzc-live--lightest: #E8F2F2;
+
+.color--nzc-live {
+  color: $color--nzc-live !important;
+}
+.bg-color--nzc-live {
+  background-color: $color--nzc-live !important;
+}
+.color--nzc-live--light {
+  color: $color--nzc-live--light !important;
+}
+.bg-color--nzc-live--light {
+  background-color: $color--nzc-live--light !important;
+}
+.color--nzc-live--lighter {
+  color: $color--nzc-live--lighter !important;
+}
+.bg-color--nzc-live--lighter {
+  background-color: $color--nzc-live--lighter !important;
+}
+.color--nzc-live--lightest {
+  color: $color--nzc-live--lightest !important;
+}
+.bg-color--nzc-live--lightest {
+  background-color: $color--nzc-live--lightest !important;
+}
+
+// root
+:root {
+  --color--nzc-live: #{$color--nzc-live};
+  --color--nzc-live--light: #{$color--nzc-live--light};
+  --color--nzc-live--lighter: #{$color--nzc-live--lighter};
+  --color--nzc-live--lightest: #{$color--nzc-live--lightest};
+}
+
+// styles
+.nzc_live {
+  // sidebar
+  .icon--color {
+    filter: brightness(0) saturate(100%) invert(37%) sepia(80%) saturate(414%) hue-rotate(131deg) brightness(85%) contrast(93%);
+  }
+  // menu
+  .menu__item {
+    color: var(--color--nzc-live);
+  }
+  // buttons
+  .nzc-btn {
+    background-color: var(--color--nzc-live);
+  }
+  // dashboard - cards
+  .dashboard__card-content {
+    background-color: var(--color--nzc-live);
+  }
+  .dashboard__card-image-overlay {
+    background-color: var(--color--nzc-live);
+  }
+  .dashboard__card-horizontal {
+    color: var(--color--nzc-live);
+    background-color: var(--color--nzc-live--lightest);
+  }
+  .widget__arrow {
+    filter: brightness(0) saturate(100%) invert(37%) sepia(80%) saturate(414%) hue-rotate(131deg) brightness(85%) contrast(93%);
+  }
+}

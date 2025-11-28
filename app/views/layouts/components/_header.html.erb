@@ -1,7 +1,12 @@
-<div class="header__top">
-  <h1 class="d-flex flex-column justify-content-center justify-content-md-start align-items-center align-items-md-start text-center text-md-start">
-    <div class="h6">Welcome to DataForest</div>
-    <div class="h1">Your Dashboard</div>
-  </h1>
-  <img src="<%= asset_path('dataforest_logo.svg') %>" alt="Data Forest Logo" class="header__logo">
+<div class="header">
+  <div class="header__logo-container">
+    <img src="<%= asset_path('logos/nzc_live.svg') %>"  class="header__logo me-4">
+    <i class="menu--open d-lg-none fa-solid fa-bars"></i>
+  </div>
+  <div class="header__content">
+    <p class="mb-4 mb-lg-2"><span class="font--bold">Welcome to NZC Live.</span> NZC LIVE is a cloud-based real time carbon capture monitoring platform that captures energy consumption and associated carbon emissions of a building from the data collected by the Building Management System.</p>
+    <%= link_to "Add a building", root_path, class: "nzc-btn" %>
+  </div>
+  <div class="header__logo-brand"></div>
+  <img src="<%= asset_path(local_assigns[:logo]) %>"  class="header__logo-brand ms-4">
 </div>
